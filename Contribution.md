@@ -2,6 +2,7 @@
 Hello dear friend, welcome!
 This guide details how to contribute to this repository.
 
+#### Links of Paid Books and Courses will not be added in the repository. 
 
 ### Formatting
 + All lists are `.md` files. Try to learn Github's Markdown syntax. It's simple!
